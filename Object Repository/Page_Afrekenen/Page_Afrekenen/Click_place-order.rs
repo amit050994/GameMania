@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Click_place-order</name>
+   <tag></tag>
+   <elementGuidId>43312e48-1295-4d25-9a53-4bf1c24c6ec3</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*/text()[normalize-space(.)='Bestelling afronden']/parent::*</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;Bestelling afronden&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>6785bf85-6cc2-4432-a6d0-658a0e27867e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>35b8b259-7c7d-4392-acdc-7ea811f22170</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-primary justify-center py-2.5 btn-place-order</value>
+      <webElementGuid>d4bbdce4-c37d-46fa-82e0-db266299b29b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>x-bind</name>
+      <type>Main</type>
+      <value>buttonPlaceOrder</value>
+      <webElementGuid>56809951-8a78-43f9-9ed9-57d2c2aa4c1f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-step</name>
+      <type>Main</type>
+      <value>{&quot;place&quot;:true}</value>
+      <webElementGuid>9560f2d4-0199-43c2-8da7-ad66bf02d6c4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+        Bestelling afronden    </value>
+      <webElementGuid>9fdb8012-0216-4911-bd57-cb5a0602ebe3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;hyva-checkout-container&quot;)/div[@class=&quot;grid gap-6 grid-cols-1 lg:grid-cols-3&quot;]/div[@class=&quot;area-right checkout-summary space-y-6&quot;]/nav[@class=&quot;checkout-nav&quot;]/div[@class=&quot;checkout-nav-main&quot;]/button[@class=&quot;btn btn-primary justify-center py-2.5 btn-place-order&quot;]</value>
+      <webElementGuid>917478bf-6fe7-4fae-b4ea-5699fc622818</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//button[@type='button'])[4]</value>
+      <webElementGuid>6a6de1d0-6a4f-411e-83eb-4a68524c1fe0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='hyva-checkout-container']/div/div[3]/nav/div/button</value>
+      <webElementGuid>cd403eeb-537e-4869-a091-fbe4df09c12b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Opmerkingen bij je bestelling (optioneel)'])[1]/following::button[1]</value>
+      <webElementGuid>38922e2d-cb3d-4768-973e-9761de3d5bd2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='€ 53,95'])[4]/following::button[1]</value>
+      <webElementGuid>87588dac-c3e4-469c-b9cb-0e68c03e89fa</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Information has been updated'])[1]/preceding::button[1]</value>
+      <webElementGuid>634ecb30-c7ba-449c-b1ef-01116563149c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Sluiten'])[1]/preceding::button[1]</value>
+      <webElementGuid>922ccab8-b7c6-4da5-a5ee-491f56577338</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Bestelling afronden']/parent::*</value>
+      <webElementGuid>40afe1c9-d5aa-4d2f-bb36-2a6fd4fd7e56</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//nav/div/button</value>
+      <webElementGuid>504c559e-0b52-4221-bde3-8aa3f1ecead6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = '
+        Bestelling afronden    ' or . = '
+        Bestelling afronden    ')]</value>
+      <webElementGuid>38f3fa2f-eacf-4e9e-86eb-a20f99f2a264</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

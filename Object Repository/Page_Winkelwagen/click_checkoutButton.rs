@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>click_checkoutButton</name>
+   <tag></tag>
+   <elementGuidId>dd9ea02b-fc18-4fe7-a268-98042458b11e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#checkout-link-button</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//a[@id='checkout-link-button']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;Ga door naar afrekenen&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>ba5df0df-43b2-451a-8b9d-d35541e0fd33</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>@click.prevent.stop</name>
+      <type>Main</type>
+      <value>$dispatch('toggle-authentication',
+        {url: 'https://hyvabe.gamemania.com/checkout/'});</value>
+      <webElementGuid>bf051c99-2906-4e1f-9c1e-8bbaced0dbae</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://hyvabe.gamemania.com/checkout/</value>
+      <webElementGuid>4ed492ac-d776-4db7-ad93-86b3ce975982</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Ga door naar afrekenen</value>
+      <webElementGuid>e055baf8-11f5-4086-886d-a08d71810c3b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>checkout my-4 btn btn-primary btn-size-lg justify-center</value>
+      <webElementGuid>89393d4b-7cb0-4405-8d73-62b2c6e467d1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>checkout-link-button</value>
+      <webElementGuid>1e276264-47c5-4570-9e63-1046e2ce2c28</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+        Ga door naar afrekenen    </value>
+      <webElementGuid>339b3785-49d5-405d-9ff7-41c5d2abc60d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;checkout-link-button&quot;)</value>
+      <webElementGuid>87479585-0a8c-4807-9ad8-69b28cf4d508</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//a[@id='checkout-link-button']</value>
+      <webElementGuid>e493f8e7-c2a9-4aab-9be5-14e0502c1e4c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//main[@id='maincontent']/div[4]/div/section/div/div/div[2]/nav/ul/li/a</value>
+      <webElementGuid>895a8a9a-2ec1-46ab-accf-5977ae178fa9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:link</name>
+      <type>Main</type>
+      <value>//a[contains(text(),'Ga door naar afrekenen')]</value>
+      <webElementGuid>02b108b0-5a45-4b2a-99cb-71eae46b024b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='€ 53,95'])[4]/following::a[1]</value>
+      <webElementGuid>8a066f4b-3cf7-418f-8125-03a3148ba175</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Totaalbedrag'])[1]/following::a[1]</value>
+      <webElementGuid>997a042b-4804-4af2-9bf1-2b0abc094c69</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Producten in winkelwagen'])[1]/preceding::a[1]</value>
+      <webElementGuid>26407a44-a607-48b5-8ca5-f6094bebc1ff</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Artikel'])[1]/preceding::a[1]</value>
+      <webElementGuid>ebade0ba-17e0-40ae-921e-79b3e9164283</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Ga door naar afrekenen']/parent::*</value>
+      <webElementGuid>051c73d0-ff0d-43f1-a8de-98d1d7028c36</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>(//a[contains(@href, 'https://hyvabe.gamemania.com/checkout/')])[4]</value>
+      <webElementGuid>808cc5ae-f1b2-402f-a698-e7aba6264785</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//li/a</value>
+      <webElementGuid>5a701e3b-a612-4f5d-94d9-2cae3355ea35</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'https://hyvabe.gamemania.com/checkout/' and @title = 'Ga door naar afrekenen' and @id = 'checkout-link-button' and (text() = '
+        Ga door naar afrekenen    ' or . = '
+        Ga door naar afrekenen    ')]</value>
+      <webElementGuid>0a7434da-08be-4018-bd6f-6a93e6c1401e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Scroll_ToBuyNow</name>
+   <tag></tag>
+   <elementGuidId>f5a3284f-88f5-4ece-b918-aab907115801</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*/text()[normalize-space(.)='Direct kopen']/parent::*</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#O9HCKIQ</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=heading[name=&quot;Pre-orders&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>h3</value>
+      <webElementGuid>92affb18-35fb-4859-ad07-29f34dea2f38</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>O9HCKIQ</value>
+      <webElementGuid>cb254b9e-ce0c-4bd6-914c-9922ef43e8bb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Pre-orders </value>
+      <webElementGuid>b1080749-6ed0-40e0-803e-db148297bbd4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;maincontent&quot;)/div[@class=&quot;columns&quot;]/div[@class=&quot;column main&quot;]/div[3]/div[1]/div[@class=&quot;home-products-title&quot;]/h3[@id=&quot;O9HCKIQ&quot;]</value>
+      <webElementGuid>b0965130-ec12-482a-88c2-35b8dad8b596</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//h3[@id='O9HCKIQ']</value>
+      <webElementGuid>3283b2a0-b025-4d68-9f2f-6c72244b149e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//main[@id='maincontent']/div[3]/div/div[3]/div/div[5]/h3</value>
+      <webElementGuid>b4b42f65-d645-4a6a-a74b-3ec69a35831a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Xbox One'])[4]/following::h3[1]</value>
+      <webElementGuid>a6d68f17-a1db-484f-ab8d-d3245eb16413</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Xbox Series X/S'])[4]/following::h3[1]</value>
+      <webElementGuid>8bbc6980-8b1b-4dba-b08b-c3776e99e1cc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Bekijk alles →'])[1]/preceding::h3[1]</value>
+      <webElementGuid>c8e3cdbf-e036-44d4-93e7-8da69976edaa</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='EA Sports FC 26'])[1]/preceding::h3[2]</value>
+      <webElementGuid>3e955afc-5d57-48c3-811a-614d72fe97b0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//h3</value>
+      <webElementGuid>65b15144-6b48-4da6-864a-da4d0a088ab7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//h3[@id = 'O9HCKIQ' and (text() = 'Pre-orders ' or . = 'Pre-orders ')]</value>
+      <webElementGuid>2e28d9c3-71de-46d9-904d-219f3396ee68</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

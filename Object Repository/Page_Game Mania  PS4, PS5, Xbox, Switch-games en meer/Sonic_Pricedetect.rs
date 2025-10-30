@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Sonic_Pricedetect</name>
+   <tag></tag>
+   <elementGuidId>9b57e6f9-6c84-4202-8309-78d8adb0caee</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='Sonic'])[16]/preceding::span[1]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#header >> internal:text=&quot;€ 53,95&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>d1ecad64-70b3-4e33-93ea-f7d63dd00b93</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>text-gray-700 font-semibold justify-end lg:flex-col xl:flex-row</value>
+      <webElementGuid>33a1d828-c70d-481e-baf0-b76d0cfe7d16</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>x-html</name>
+      <type>Main</type>
+      <value>itemPrice</value>
+      <webElementGuid>30dab996-e43b-4b54-9667-5c14921741ba</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>€ 53,95</value>
+      <webElementGuid>04090d45-7a7e-4b59-86ea-11f77d84b6e4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;header&quot;)/div[@class=&quot;container flex lg:flex-nowrap items-center w-full mx-auto mt-0 pt-3 pb-4&quot;]/div[@class=&quot;flex items-center gap-2 md:gap-1 search_bar lg:order-2 order-3 apply-full-width lg:flex-1 lg:justify-end&quot;]/div[@class=&quot;items-center flex relative apply-full-width lg:flex-1 lg:justify-center&quot;]/div[@class=&quot;search-content-wrapper apply-full-width w-full lg:max-w-[390px] lg:mx-auto&quot;]/div[@class=&quot;mx-auto text-black container&quot;]/div[@class=&quot;relative&quot;]/div[@id=&quot;mirasvitSearchResults&quot;]/div[@class=&quot;flex flex-col&quot;]/div[@class=&quot;overflow-y-auto overflow-x-hidden gap-1 max-h-[65vh] sm:grid-cols-8&quot;]/div[@class=&quot;mstInPage__itemList magento_catalog_product&quot;]/div[@class=&quot;container mx-auto grid grid-cols-1 mb-6 p-2 gap-4  gap-1&quot;]/div[@class=&quot;mst-searchautocomplete__item flex flex-row text-base card p-1&quot;]/div[@class=&quot;priceinfo mt-auto px-2 w-full pb-2 text-sm&quot;]/div[@class=&quot;flex justify-between&quot;]/div[@class=&quot;flex flex-row text-base mt-2&quot;]/span[@class=&quot;text-gray-700 font-semibold justify-end lg:flex-col xl:flex-row&quot;]</value>
+      <webElementGuid>6f02f88f-0839-4277-9172-063e684f1376</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='mirasvitSearchResults']/div[2]/div/div/div[2]/div[3]/div[3]/div/div/span</value>
+      <webElementGuid>a3495d1f-0075-4d9c-ac0f-315c23eec33d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Sonic'])[15]/following::span[1]</value>
+      <webElementGuid>e28fee72-e706-4bae-b5d5-11f330cecfd4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Sonic'])[14]/following::span[2]</value>
+      <webElementGuid>9e98f2d2-b199-4748-878f-469eb58ef686</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Sonic'])[16]/preceding::span[1]</value>
+      <webElementGuid>3a3da7be-a3da-4c70-89fa-7856e81853c5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='€ 53,95']/parent::*</value>
+      <webElementGuid>3aee5802-38ac-4213-ba36-d540a2163bed</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div[3]/div/div/span</value>
+      <webElementGuid>a6d93b89-cea0-4f04-95b2-e9260cf1f241</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '€ 53,95' or . = '€ 53,95')]</value>
+      <webElementGuid>820009bc-b757-449f-aebc-6a5ec3168550</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

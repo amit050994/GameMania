@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Search_productName</name>
+   <tag></tag>
+   <elementGuidId>81bea716-29fb-4d32-92d6-83c2ce305ea2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='FC'])[9]/preceding::span[1]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;€ 64,50&quot;i >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>35888c7f-436b-4aec-b9ac-98947141b561</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>text-gray-700 font-semibold justify-end lg:flex-col xl:flex-row</value>
+      <webElementGuid>551ea1ce-716a-46c3-9b59-f0ff2ec7e324</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>x-html</name>
+      <type>Main</type>
+      <value>itemPrice</value>
+      <webElementGuid>59c75cec-32d8-49eb-9624-c87d16213a0a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>€ 64,50</value>
+      <webElementGuid>23131c7d-c90a-4abc-b612-fea9612d5701</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;header&quot;)/div[@class=&quot;container flex lg:flex-nowrap items-center w-full mx-auto mt-0 pt-3 pb-4&quot;]/div[@class=&quot;flex items-center gap-2 md:gap-1 search_bar lg:order-2 order-3 apply-full-width lg:flex-1 lg:justify-end&quot;]/div[@class=&quot;items-center flex relative apply-full-width lg:flex-1 lg:justify-center&quot;]/div[@class=&quot;search-content-wrapper apply-full-width w-full lg:max-w-[390px] lg:mx-auto&quot;]/div[@class=&quot;mx-auto text-black container&quot;]/div[@class=&quot;relative&quot;]/div[@id=&quot;mirasvitSearchResults&quot;]/div[@class=&quot;flex flex-col border-t border-[#1ba1fc] border-t-2 rounded-s-lg&quot;]/div[@class=&quot;overflow-y-auto overflow-x-hidden gap-1 max-h-[65vh] sm:grid-cols-8&quot;]/div[@class=&quot;mstInPage__itemList magento_catalog_product&quot;]/div[@class=&quot;container mx-auto grid grid-cols-1 mb-6 p-2 gap-4  gap-1&quot;]/div[@class=&quot;mst-searchautocomplete__item flex flex-row text-base card p-1&quot;]/div[@class=&quot;priceinfo mt-auto px-2 w-full pb-2 text-sm&quot;]/div[@class=&quot;flex justify-between&quot;]/div[@class=&quot;flex flex-row text-base mt-2&quot;]/span[@class=&quot;text-gray-700 font-semibold justify-end lg:flex-col xl:flex-row&quot;]</value>
+      <webElementGuid>885d70ba-acb2-46c1-a79c-604b2e150799</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='mirasvitSearchResults']/div[2]/div/div/div[2]/div/div[3]/div/div/span</value>
+      <webElementGuid>5baa11ea-e597-47bc-a5a6-99eb3c8df3cf</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='FC'])[8]/following::span[2]</value>
+      <webElementGuid>1d44f777-a855-4b03-99e1-58460f9f2b3b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='FC'])[7]/following::span[4]</value>
+      <webElementGuid>d0b01f01-1309-46b8-ae70-08305ae23dec</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='FC'])[9]/preceding::span[1]</value>
+      <webElementGuid>46a53fee-70de-4c09-af5d-701a21c24068</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='€ 64,50']/parent::*</value>
+      <webElementGuid>068b1df9-c0ef-453b-ab4b-95baa1366e11</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div[3]/div/div/span</value>
+      <webElementGuid>0fa64499-9ba9-4746-be62-8a78e8afefe8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '€ 64,50' or . = '€ 64,50')]</value>
+      <webElementGuid>db120fd9-f456-4db6-8854-1c1667f3be5b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

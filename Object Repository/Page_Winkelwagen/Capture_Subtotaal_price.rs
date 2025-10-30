@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Capture_Subtotaal_price</name>
+   <tag></tag>
+   <elementGuidId>3d5ac5ce-359a-4688-9953-00afe117c24b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//table[@id='shopping-cart-table']/tbody/tr/td[4]/span[2]/span/span</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#shopping-cart-table >> internal:text=&quot;€ 53,95&quot;i >> nth=1</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>2073178e-cb93-4bcf-9eda-395c1046ab29</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>price</value>
+      <webElementGuid>12386484-05af-4351-ae3e-fe9ad0d7ffcf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>€ 53,95</value>
+      <webElementGuid>47248a40-825d-4b24-b2f4-073051c9ee51</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;shopping-cart-table&quot;)/tbody[@class=&quot;cart item bg-white even:bg-container-darker&quot;]/tr[@class=&quot;item-info align-top text-left lg:text-right flex flex-wrap lg:table-row&quot;]/td[@class=&quot;col subtotal pt-6 px-4 block w-full sm:w-1/3 lg:w-auto lg:table-cell&quot;]/span[@class=&quot;price-including-tax&quot;]/span[@class=&quot;cart-price&quot;]/span[@class=&quot;price&quot;]</value>
+      <webElementGuid>41659af9-3617-4786-bb32-d9f507728733</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//table[@id='shopping-cart-table']/tbody/tr/td[4]/span[2]/span/span</value>
+      <webElementGuid>7dcb3706-6e0a-4bba-b1e6-453e1cad0784</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Subtotaal'])[3]/following::span[3]</value>
+      <webElementGuid>675a18e0-5ae4-427b-8860-82db4d062fd8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Aantal'])[3]/following::span[4]</value>
+      <webElementGuid>35da2b84-cf1b-42a3-95ec-7d6c7776e631</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Winkelwagen bijwerken'])[1]/preceding::span[1]</value>
+      <webElementGuid>d152c90c-1b7d-4ee6-89c8-961bb34cd9fa</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Kortingscode toepassen'])[1]/preceding::span[1]</value>
+      <webElementGuid>440be02c-43db-473a-91a1-3b618cc98843</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[4]/span[2]/span/span</value>
+      <webElementGuid>7f6b2d4c-3296-4cf1-9add-28990cfa8745</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '€ 53,95' or . = '€ 53,95')]</value>
+      <webElementGuid>bfd4389d-daf2-43be-9f15-61416555cf90</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

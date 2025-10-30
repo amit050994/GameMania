@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Select_Username</name>
+   <tag></tag>
+   <elementGuidId>459ac453-ec31-4f22-8a95-3536087293f4</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*/text()[normalize-space(.)='Welkom']/parent::*</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Welkom Test&quot;i >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>4786f72e-1787-4ebd-b36d-9632a03b03f0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>@click</name>
+      <type>Main</type>
+      <value>open = !open</value>
+      <webElementGuid>c621d87e-7e51-4b8b-9310-d934c3ba98a1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>:aria-expanded</name>
+      <type>Main</type>
+      <value>open ? 'true' : 'false'</value>
+      <webElementGuid>82098bd7-3e13-47a5-8342-7accd6b91891</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>font-medium text-white hidden lg:block mt-2.5 leading-tight text-center</value>
+      <webElementGuid>414cf955-2027-4148-a9cd-f68c00a4504e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-expanded</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>5326e6e5-a1a1-4ccc-9742-964c74e4d32b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                Welkom
+                Test</value>
+      <webElementGuid>1c6e8a49-a509-4d46-ac45-e15583ddbef4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;header&quot;)/div[@class=&quot;container flex lg:flex-nowrap items-center w-full mx-auto mt-0 pt-3 pb-4&quot;]/div[@class=&quot;flex items-center gap-2 md:gap-1 search_bar lg:order-2 order-3 apply-full-width lg:flex-1 lg:justify-end&quot;]/div[@class=&quot;items-center gap-5 flex customer_mini desktop_views hidden sm:flex&quot;]/div[@class=&quot;relative inline-block&quot;]/div[@class=&quot;relative flex items-center gap-2 cursor-pointer&quot;]/span[@class=&quot;font-medium text-white hidden lg:block mt-2.5 leading-tight text-center&quot;]</value>
+      <webElementGuid>9d9f699f-d96a-4c3b-b3b7-cdeafa172005</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='header']/div/div[2]/div[2]/div[2]/div/span</value>
+      <webElementGuid>400f6be6-129c-4e1c-b931-f76c549593e4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Bezig met laden...'])[1]/following::span[1]</value>
+      <webElementGuid>16f17e01-78d4-4936-b618-99b8d5d05d2a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Search'])[1]/following::span[2]</value>
+      <webElementGuid>76a2285c-6637-405e-b06c-44cdc8813dfc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Mijn Account'])[1]/preceding::span[1]</value>
+      <webElementGuid>cf1bb625-c13f-4d54-ba1d-7f77f746c123</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Uitloggen'])[1]/preceding::span[1]</value>
+      <webElementGuid>107846a1-5ac4-4d8a-8129-52e280f6e08a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Welkom']/parent::*</value>
+      <webElementGuid>b65b8816-ef8f-4669-8f7e-043028136107</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/span</value>
+      <webElementGuid>2e67a40a-9c0d-486d-936d-4972dd6aaa1f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '
+                Welkom
+                Test' or . = '
+                Welkom
+                Test')]</value>
+      <webElementGuid>cd717315-47c5-49d2-b793-797ff3a05372</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
