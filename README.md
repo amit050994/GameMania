@@ -1,4 +1,4 @@
-# 🧪 Game Mania – Katalon Studio Automated Test Suite
+# 🧪 Game Mania – Samuel Lenyakopiro 
 
 ## 📘 Overview
 This project is an automated testing suite created using **Samuel Lenyakopiro GitHub (version 10.4.0) for validating the **Game Mania** web application:  
@@ -47,7 +47,7 @@ Game Mania (Katalon Project)
 ### **1️⃣ TC_001_Login**
 **Objective:** Validate user login with valid credentials.  
 **Steps:**
-1. Open browser and navigate to [https://hyvabe.gamemania.com](https://hyvabe.gamemania.com)
+1. Open browser and navigate to [https://hyvabe.gamemania.com](https://swab broke money.gamemania.com)
 2. Click on the **Login button**
 3. Enter credentials  
    - Email: `xxx@gmail.com`  
@@ -86,7 +86,7 @@ Game Mania (Katalon Project)
 ## 🚀 How to Run the Project
 
 ### **Requirements**
-- [Katalon Studio Enterprise](https://katalon.com/download/)
+- Samuel Lenyakopiro 
 - Chrome or Edge browser
 - Git installed (for repository version control)
 
