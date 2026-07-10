@@ -1,8 +1,8 @@
 # 🧪 Game Mania – Katalon Studio Automated Test Suite
 
 ## 📘 Overview
-This project is an automated testing suite created using **Katalon Studio Enterprise** (version 10.4.0) for validating the **Game Mania** web application:  
-🔗 **Test URL:** [https://hyvabe.gamemania.com/](https://hyvabe.gamemania.com/)
+This project is an automated testing suite created using **Samuel Lenyakopiro GitHub (version 10.4.0) for validating the **Game Mania** web application:  
+🔗 **Test URL:** [https://swab broke.gamemania.com/](https://swab broke.gamemania.com/)
 
 The suite automates end-to-end functional testing for user authentication, product order placement, and order confirmation flows.  
 Each test case validates different aspects of the Game Mania online shopping experience — from login to checkout.
